@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Más allá del modelo animal</title>
+<meta name="claude:search" content="Web divulgativa en español, inglés, francés y portugués sobre la evidencia científica y regulatoria acerca del uso de animales en laboratorios y las nuevas metodologías sin animales (NAMs). Incluye un embudo de traducción de terapias a humanos, cifras clave, glosario, cronología regulatoria, dónde consultar estadísticas oficiales, objeciones frecuentes y lecturas recomendadas. Estilo de lámina científica con tipografía serif y tintas carmín y azul de Prusia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--soft:light-dark(#4a5160,#a9b0bd);--line:light-dark(#dfe2e8,#262c36);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb2f0);--band:light-dark(#0b4f8a,#0d2440);--tint:light-dark(#f3f6fa,#151a22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0 0 .5em}h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px;line-height:1.25}
+a{color:var(--blue)}p{margin:0 0 1em}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+section{padding:clamp(48px,8vw,96px) 0}.lede{font-size:19px;color:var(--soft);max-width:68ch}.note{font-size:14px;color:var(--soft)}
+html:not([data-lang=es]) .es,html:not([data-lang=en]) .en,html:not([data-lang=fr]) .fr,html:not([data-lang=pt]) .pt{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .wrap{display:flex;gap:20px;align-items:center;min-height:60px;flex-wrap:wrap}
+nav b{font-size:17px;margin-right:auto}.links{display:flex;gap:20px;white-space:nowrap}.links a{color:var(--ink);text-decoration:none;font-size:15px;flex:none;padding:10px 0}.links a:hover{color:var(--red)}
+.lang{display:flex;border:1px solid var(--line)}.lang button{font:600 14px Literata,Georgia,serif;min-width:46px;min-height:40px;border:0;background:none;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}.lang button:focus-visible{outline:3px solid var(--red)}
+@media(min-width:1000px){nav{position:sticky;top:0;z-index:5}}
+@media(max-width:999px){nav .wrap{padding-top:10px}.links{order:3;width:100%}}
+</style>
+<nav><div class="wrap"><b><span class="es">Más allá del modelo animal</span><span class="en">Beyond the animal model</span><span class="fr">Au-delà du modèle animal</span><span class="pt">Além do modelo animal</span></b>
+<div class="lang" role="group" aria-label="Idioma / Language / Langue / Idioma"><button data-v="es" aria-pressed="true">ES</button><button data-v="en" aria-pressed="false">EN</button><button data-v="fr" aria-pressed="false">FR</button><button data-v="pt" aria-pressed="false">PT</button></div>
+<div class="links scroll">
+<a href="#traduccion"><span class="es">Traducción</span><span class="en">Translation</span><span class="fr">Transposition</span><span class="pt">Tradução</span></a>
+<a href="#nams">NAMs</a>
+<a href="#cambios"><span class="es">Qué cambia</span><span class="en">What's changing</span><span class="fr">Ce qui change</span><span class="pt">O que muda</span></a>
+<a href="#europa"><span class="es">Europa</span><span class="en">Europe</span><span class="fr">Europe</span><span class="pt">Europa</span></a>
+<a href="#datos"><span class="es">Datos oficiales</span><span class="en">Official data</span><span class="fr">Données officielles</span><span class="pt">Dados oficiais</span></a>
+<a href="#objeciones"><span class="es">Objeciones</span><span class="en">Objections</span><span class="fr">Objections</span><span class="pt">Objeções</span></a>
+<a href="#fuentes"><span class="es">Fuentes</span><span class="en">Sources</span><span class="fr">Sources</span><span class="pt">Fontes</span></a>
+</div></div></nav>
+
+<style>
+.hero{padding-top:clamp(32px,6vw,72px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,52px)}
+.funnel{background:var(--tint);border:1px solid var(--line);padding:clamp(20px,3vw,32px)}
+.funnel h3{margin-bottom:4px}.row{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;align-items:center;margin:14px 0}
+.row span{font-size:15px;line-height:1.3}.bar{height:46px;background:var(--blue);display:flex;align-items:center;justify-content:flex-end;padding:0 12px;color:#fff;font-weight:700;font-size:20px}
+.bar.last{background:var(--red);justify-content:flex-start;padding:0 0 0 calc(100% + 10px);color:var(--red);white-space:nowrap}
+.side p{font-size:18px}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:7em minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="wrap grid">
+  <div class="funnel">
+    <h3 class="es">De cada 100 terapias que se prueban en animales…</h3><h3 class="en">Out of every 100 therapies tested in animals…</h3><h3 class="fr">Sur 100 traitements testés chez l'animal…</h3><h3 class="pt">De cada 100 terapias testadas em animais…</h3>
+    <p class="note es">367 tratamientos para 54 enfermedades humanas (Ineichen et al., PLOS Biology, 2024)</p><p class="note en">367 treatments for 54 human diseases (Ineichen et al., PLOS Biology, 2024)</p><p class="note fr">367 traitements pour 54 maladies humaines (Ineichen et al., PLOS Biology, 2024)</p><p class="note pt">367 tratamentos para 54 doenças humanas (Ineichen et al., PLOS Biology, 2024)</p>
+    <div class="row"><span><span class="es">Se prueban en animales</span><span class="en">Tested in animals</span><span class="fr">Testés chez l'animal</span><span class="pt">Testadas em animais</span></span><div class="bar" style="width:100%">100</div></div>
+    <div class="row"><span><span class="es">Se prueban en personas</span><span class="en">Tested in people</span><span class="fr">Testés chez l'humain</span><span class="pt">Testadas em pessoas</span></span><div class="bar" style="width:50%">50</div></div>
+    <div class="row"><span><span class="es">Llegan a un ensayo clínico riguroso</span><span class="en">Reach a rigorous clinical trial</span><span class="fr">Atteignent un essai clinique rigoureux</span><span class="pt">Chegam a um ensaio clínico rigoroso</span></span><div class="bar" style="width:40%">40</div></div>
+    <div class="row"><span><span class="es">Se aprueban para pacientes</span><span class="en">Approved for patients</span><span class="fr">Autorisés pour les patients</span><span class="pt">Aprovadas para pacientes</span></span><div class="bar last" style="width:5%">5</div></div>
+  </div>
+  <div class="side">
+    <div class="es"><h1>Lo que dice la evidencia sobre los animales en el laboratorio</h1>
+    <p>Solo 1 de cada 20 tratamientos probados en animales llega a aprobarse para personas. A la vez, se están desarrollando métodos basados en células y datos humanos, y los reguladores de Estados Unidos y Europa ya han empezado a aceptarlos.</p>
+    <p class="note">Aquí encontrarás los datos explicados de forma sencilla, con su fuente y sus límites, para que puedas comprobarlos tú.</p></div>
+    <div class="en"><h1>What the evidence says about animals in the lab</h1>
+    <p>Only 1 in 20 treatments tested in animals is ever approved for people. Meanwhile, methods based on human cells and data are maturing, and regulators in the US and Europe have started to accept them.</p>
+    <p class="note">Here you'll find the data explained in plain language, with its source and its limits, so you can check it yourself.</p></div>
+    <div class="fr"><h1>Ce que disent les données sur les animaux de laboratoire</h1>
+    <p>Seul 1 traitement sur 20 testé chez l'animal est finalement autorisé chez l'humain. Pendant ce temps, des méthodes fondées sur des cellules et des données humaines progressent, et les autorités américaines et européennes commencent à les accepter.</p>
+    <p class="note">Vous trouverez ici les données expliquées simplement, avec leur source et leurs limites, pour pouvoir les vérifier vous-même.</p></div>
+    <div class="pt"><h1>O que dizem as evidências sobre os animais no laboratório</h1>
+    <p>Só 1 em cada 20 tratamentos testados em animais chega a ser aprovado para pessoas. Ao mesmo tempo, métodos baseados em células e dados humanos estão avançando, e as agências dos Estados Unidos e da Europa já começaram a aceitá-los.</p>
+    <p class="note">Aqui você encontra os dados explicados de forma simples, com a fonte e os limites de cada um, para poder conferir por conta própria.</p></div>
+  </div>
+</div></header>
+
+<style>
+.stats{background:var(--band);color:#fff;padding:clamp(36px,6vw,64px) 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.stats b{display:block;font-size:clamp(34px,4.4vw,48px);line-height:1;margin-bottom:10px}.stats p{font-size:15px;margin:0;opacity:.92}
+@media(max-width:820px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="stats"><div class="wrap">
+  <div><b>5 %</b><p class="es">de los tratamientos probados en animales se aprueba para personas.</p><p class="en">of treatments tested in animals gets approved for people.</p><p class="fr">des traitements testés chez l'animal sont autorisés chez l'humain.</p><p class="pt">dos tratamentos testados em animais são aprovados para pessoas.</p></div>
+  <div><b>&gt;90 %</b><p class="es">de los fármacos que se prueban en personas fracasa, sobre todo por efectos tóxicos o falta de eficacia que no se vieron antes (Comisión Europea).</p><p class="en">of drugs tested in people fail, mostly due to toxicity or lack of efficacy not seen earlier (European Commission).</p><p class="fr">des médicaments testés chez l'humain échouent, surtout pour toxicité ou manque d'efficacité non détectés avant (Commission européenne).</p><p class="pt">dos medicamentos testados em pessoas fracassam, sobretudo por toxicidade ou falta de eficácia não detectadas antes (Comissão Europeia).</p></div>
+  <div><b><span class="es">7,97 M</span><span class="en">7.97 M</span><span class="fr">7,97 M</span><span class="pt">7,97 mi</span></b><p class="es">animales usados por primera vez en experimentos en la UE y Noruega en 2023, un 4,9 % menos que en 2022.</p><p class="en">animals used for the first time in experiments in the EU and Norway in 2023, down 4.9% from 2022.</p><p class="fr">animaux utilisés pour la première fois dans des expériences dans l'UE et en Norvège en 2023, soit 4,9 % de moins qu'en 2022.</p><p class="pt">animais usados pela primeira vez em experimentos na UE e na Noruega em 2023, 4,9 % a menos que em 2022.</p></div>
+  <div><b>15</b><p class="es">ámbitos, medicamentos incluidos, en el plan europeo de 2026 para dejar de usar animales en pruebas de seguridad.</p><p class="en">areas, medicines included, in the EU's 2026 plan to phase out animals in safety testing.</p><p class="fr">domaines, médicaments compris, dans le plan européen de 2026 pour abandonner les animaux dans les tests de sécurité.</p><p class="pt">áreas, incluindo medicamentos, no plano europeu de 2026 para abandonar o uso de animais em testes de segurança.</p></div>
+</div></div>
+
+<style>
+.minute{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.minute div{border-top:4px solid var(--red);padding-top:16px}.minute p{margin:0}
+@media(max-width:820px){.minute{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="resumen"><div class="wrap">
+  <h2 class="es">Todo esto, en un minuto</h2><h2 class="en">All of this, in one minute</h2><h2 class="fr">L'essentiel en une minute</h2><h2 class="pt">Tudo isso em um minuto</h2>
+  <div class="minute es">
+    <div><h3>El problema</h3><p>Un ratón no es una persona. Muchos tratamientos que funcionan en animales fallan o resultan peligrosos en humanos.</p></div>
+    <div><h3>La alternativa</h3><p>Hoy se pueden cultivar tejidos humanos en miniatura y simular fármacos por ordenador. Para algunas pruebas, ya dan información más útil que los animales.</p></div>
+    <div><h3>El cambio</h3><p>Las leyes todavía piden pruebas en animales para muchos productos, pero EE. UU. y la UE ya están planificando cómo dejar de hacerlo.</p></div>
+  </div>
+  <div class="minute en">
+    <div><h3>The problem</h3><p>A mouse is not a person. Many treatments that work in animals fail or turn out to be dangerous in humans.</p></div>
+    <div><h3>The alternative</h3><p>We can now grow miniature human tissues and simulate drugs on computers. For some tests, they already give more useful information than animals.</p></div>
+    <div><h3>The shift</h3><p>Laws still require animal tests for many products, but the US and the EU are already planning how to phase them out.</p></div>
+  </div>
+  <div class="minute fr">
+    <div><h3>Le problème</h3><p>Une souris n'est pas un être humain. Beaucoup de traitements qui fonctionnent chez l'animal échouent ou s'avèrent dangereux chez l'humain.</p></div>
+    <div><h3>L'alternative</h3><p>On sait aujourd'hui cultiver des tissus humains miniatures et simuler des médicaments par ordinateur. Pour certains tests, ils donnent déjà des informations plus utiles que les animaux.</p></div>
+    <div><h3>Le changement</h3><p>La loi exige encore des tests sur animaux pour de nombreux produits, mais les États-Unis et l'UE préparent déjà leur abandon.</p></div>
+  </div>
+  <div class="minute pt">
+    <div><h3>O problema</h3><p>Um camundongo não é uma pessoa. Muitos tratamentos que funcionam em animais falham ou se mostram perigosos em humanos.</p></div>
+    <div><h3>A alternativa</h3><p>Hoje é possível cultivar tecidos humanos em miniatura e simular medicamentos no computador. Para alguns testes, eles já dão informações mais úteis que os animais.</p></div>
+    <div><h3>A mudança</h3><p>As leis ainda exigem testes em animais para muitos produtos, mas os EUA e a UE já estão planejando como abandoná-los.</p></div>
+  </div>
+</div></section>
+
+<style>
+#traduccion{background:var(--tint)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.caveat{border-left:4px solid var(--red);padding:4px 0 4px 18px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="traduccion"><div class="wrap">
+  <div class="es">
+  <h2>Lo que funciona en animales a menudo no funciona en personas</h2>
+  <p class="lede">La pregunta importante no es si los animales «sirven», sino cuánto nos dicen sobre lo que pasará en una persona.</p>
+  <div class="two">
+    <div>
+      <h3>El mayor análisis hasta la fecha</h3>
+      <p>En 2024, investigadores de Zúrich y Edimburgo revisaron 122 estudios que seguían 367 tratamientos desde los animales hasta los pacientes. La mitad llegó a probarse en personas, pero solo el 5 % acabó aprobado.</p>
+      <h3>Nueve de cada diez fármacos fallan en personas</h3>
+      <p>El centro científico de la Comisión Europea calcula que más del 90 % de los fármacos que pasan de animales a ensayos con personas fracasa, y que esa cifra no ha mejorado en décadas. La mayoría falla por efectos tóxicos o porque no funcionan, dos cosas que las pruebas en animales deberían haber detectado.</p>
+    </div>
+    <div class="caveat">
+      <h3>Lo que también hay que contar</h3>
+      <p>El mismo estudio de 2024 encontró que, cuando un tratamiento funcionaba en animales y se probaba en personas, el resultado coincidía en el 86 % de los casos. Sus autores creen que el problema está en cómo se diseñan tanto los estudios con animales como los primeros ensayos en personas.</p>
+      <p>Tampoco todo el 90 % de fracasos es culpa de los animales: también influyen otras decisiones, como elegir mal la dosis o el objetivo del fármaco.</p>
+      <p><strong>Conclusión honesta:</strong> los animales no son inútiles, pero predicen peor de lo que justifica su coste ético y económico, y ya hay herramientas humanas que lo hacen mejor en casos concretos.</p>
+    </div>
+  </div></div>
+  <div class="en">
+  <h2>What works in animals often doesn't work in people</h2>
+  <p class="lede">The key question isn't whether animals are "useful", but how much they tell us about what will happen in a person.</p>
+  <div class="two">
+    <div>
+      <h3>The largest analysis to date</h3>
+      <p>In 2024, researchers in Zurich and Edinburgh reviewed 122 studies tracking 367 treatments from animals to patients. Half went on to be tested in people, but only 5% were approved.</p>
+      <h3>Nine in ten drugs fail in people</h3>
+      <p>The European Commission's science centre estimates that over 90% of drugs moving from animals to human trials fail, a figure that hasn't improved in decades. Most fail because of toxicity or because they don't work, both things animal tests are meant to catch.</p>
+    </div>
+    <div class="caveat">
+      <h3>What should also be said</h3>
+      <p>The same 2024 study found that when a treatment worked in animals and was then tested in people, results agreed 86% of the time. Its authors see the problem in how both animal studies and early human trials are designed.</p>
+      <p>Nor is all of the 90% failure rate down to animals: other choices, such as the wrong dose or drug target, also play a part.</p>
+      <p><strong>The honest conclusion:</strong> animals aren't useless, but they predict worse than their ethical and financial cost justifies, and human-based tools already do better in specific cases.</p>
+    </div>
+  </div></div>
+  <div class="fr">
+  <h2>Ce qui marche chez l'animal ne marche souvent pas chez l'humain</h2>
+  <p class="lede">La vraie question n'est pas de savoir si les animaux « servent », mais dans quelle mesure ils prédisent ce qui se passera chez une personne.</p>
+  <div class="two">
+    <div>
+      <h3>La plus grande analyse à ce jour</h3>
+      <p>En 2024, des chercheurs de Zurich et d'Édimbourg ont passé en revue 122 études suivant 367 traitements de l'animal jusqu'au patient. La moitié a été testée chez l'humain, mais seuls 5 % ont été autorisés.</p>
+      <h3>Neuf médicaments sur dix échouent chez l'humain</h3>
+      <p>Le centre scientifique de la Commission européenne estime que plus de 90 % des médicaments qui passent de l'animal aux essais chez l'humain échouent, un chiffre stable depuis des décennies. La plupart échouent pour toxicité ou inefficacité, précisément ce que les tests sur animaux devraient repérer.</p>
+    </div>
+    <div class="caveat">
+      <h3>Ce qu'il faut aussi dire</h3>
+      <p>La même étude de 2024 montre que, lorsqu'un traitement efficace chez l'animal était ensuite testé chez l'humain, les résultats concordaient dans 86 % des cas. Ses auteurs situent le problème dans la conception des études animales comme des premiers essais cliniques.</p>
+      <p>Les 90 % d'échecs ne sont pas non plus entièrement dus aux animaux : d'autres choix, comme une mauvaise dose ou une mauvaise cible, jouent aussi.</p>
+      <p><strong>Conclusion honnête :</strong> les animaux ne sont pas inutiles, mais leur pouvoir prédictif ne justifie pas leur coût éthique et financier, et des outils humains font déjà mieux dans certains cas précis.</p>
+    </div>
+  </div></div>
+  <div class="pt">
+  <h2>O que funciona em animais muitas vezes não funciona em pessoas</h2>
+  <p class="lede">A pergunta importante não é se os animais "servem", mas o quanto eles dizem sobre o que vai acontecer em uma pessoa.</p>
+  <div class="two">
+    <div>
+      <h3>A maior análise até hoje</h3>
+      <p>Em 2024, pesquisadores de Zurique e Edimburgo revisaram 122 estudos que acompanharam 367 tratamentos dos animais até os pacientes. Metade chegou a ser testada em pessoas, mas só 5 % foram aprovados.</p>
+      <h3>Nove em cada dez medicamentos falham em pessoas</h3>
+      <p>O centro científico da Comissão Europeia estima que mais de 90 % dos medicamentos que passam de animais para testes em pessoas fracassam, número que não melhora há décadas. A maioria falha por toxicidade ou por não funcionar, justamente o que os testes em animais deveriam detectar.</p>
+    </div>
+    <div class="caveat">
+      <h3>O que também precisa ser dito</h3>
+      <p>O mesmo estudo de 2024 constatou que, quando um tratamento funcionava em animais e depois era testado em pessoas, os resultados coincidiam em 86 % dos casos. Os autores apontam falhas no desenho tanto dos estudos com animais quanto dos primeiros ensaios em humanos.</p>
+      <p>Nem todos os 90 % de fracassos são culpa dos animais: outras escolhas, como dose ou alvo errados, também pesam.</p>
+      <p><strong>Conclusão honesta:</strong> os animais não são inúteis, mas preveem pior do que seu custo ético e financeiro justifica, e ferramentas baseadas em biologia humana já se saem melhor em casos específicos.</p>
+    </div>
+  </div></div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.cards div{background:var(--tint);border-top:4px solid var(--blue);padding:22px}.cards p{font-size:16px;margin:0}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px;margin-top:36px}
+.gloss dt{font-weight:700;margin-top:14px}.gloss dd{margin:0;font-size:16px;color:var(--soft)}
+@media(max-width:820px){.cards,.gloss{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="nams"><div class="wrap">
+  <div class="es">
+  <h2>NAMs: probar con biología humana, sin animales</h2>
+  <p class="lede">«NAMs» son las siglas en inglés de «nuevas metodologías de aproximación»: métodos que usan células, tejidos o datos humanos en lugar de animales.</p>
+  <div class="cards">
+    <div><h3>Organoides</h3><p>Pequeños órganos de unos milímetros, cultivados a partir de células humanas. Imitan parte de cómo funciona un riñón, un hígado o un intestino.</p></div>
+    <div><h3>Órganos en chip</h3><p>Chips del tamaño de una memoria USB con canales por donde circula líquido entre células humanas, como si fuera sangre.</p></div>
+    <div><h3>Modelos por ordenador</h3><p>Simulaciones e inteligencia artificial que predicen cómo se moverá un fármaco por el cuerpo y qué efectos tóxicos puede tener.</p></div>
+    <div><h3>Cultivos celulares 3D</h3><p>Células humanas que crecen en tres dimensiones, en bolitas (esferoides) o dentro de geles, en lugar de en una capa plana. Se comportan de forma más parecida a un tejido real.</p></div>
+    <div><h3>Bioimpresión 3D</h3><p>Impresoras que depositan capa a capa una «biotinta» con células humanas para fabricar tejidos, como piel o tejido de hígado, sobre los que probar sustancias.</p></div>
+    <div><h3>Modelos ex vivo</h3><p>Tejido humano real, donado tras una cirugía o de órganos no aptos para trasplante, que se mantiene vivo fuera del cuerpo durante un tiempo para estudiar cómo responde.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">Ejemplo real: desde 2025, la agencia del medicamento de EE. UU. (FDA) permite que algunos fármacos de anticuerpos se prueben sobre todo con estos métodos en lugar de con monos.</p>
+  <dl class="gloss">
+    <div><dt>Las 3R</dt><dd>Reemplazar, Reducir y Refinar: el principio europeo para usar menos animales y hacerlos sufrir menos.</dd></div>
+    <div><dt>In vitro / in silico</dt><dd>En el laboratorio con células («en vidrio») / en el ordenador («en silicio»).</dd></div>
+    <div><dt>Ensayo clínico</dt><dd>Estudio con personas voluntarias para comprobar si un tratamiento es seguro y funciona.</dd></div>
+    <div><dt>Ensayo regulatorio</dt><dd>Prueba que la ley exige antes de vender un producto, como un medicamento o un pesticida.</dd></div>
+  </dl></div>
+  <div class="en">
+  <h2>NAMs: testing with human biology, without animals</h2>
+  <p class="lede">NAMs stands for "new approach methodologies": methods that use human cells, tissues or data instead of animals.</p>
+  <div class="cards">
+    <div><h3>Organoids</h3><p>Tiny organs a few millimetres across, grown from human cells. They mimic part of how a kidney, liver or gut works.</p></div>
+    <div><h3>Organs-on-chips</h3><p>Chips the size of a USB stick with channels where fluid flows between human cells, much like blood.</p></div>
+    <div><h3>Computer models</h3><p>Simulations and AI that predict how a drug will move through the body and what toxic effects it may have.</p></div>
+    <div><h3>3D cell cultures</h3><p>Human cells grown in three dimensions, as small balls (spheroids) or inside gels, instead of a flat layer. They behave more like real tissue.</p></div>
+    <div><h3>3D bioprinting</h3><p>Printers that lay down a "bioink" containing human cells, layer by layer, to build tissues such as skin or liver tissue for testing substances.</p></div>
+    <div><h3>Ex vivo models</h3><p>Real human tissue, donated after surgery or from organs unsuitable for transplant, kept alive outside the body for a time to study how it responds.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">A real example: since 2025, the US Food and Drug Administration (FDA) lets some antibody drugs be tested mainly with these methods instead of monkeys.</p>
+  <dl class="gloss">
+    <div><dt>The 3Rs</dt><dd>Replace, Reduce and Refine: the European principle for using fewer animals and causing them less suffering.</dd></div>
+    <div><dt>In vitro / in silico</dt><dd>In the lab with cells ("in glass") / on a computer ("in silicon").</dd></div>
+    <div><dt>Clinical trial</dt><dd>A study with volunteers to check whether a treatment is safe and works.</dd></div>
+    <div><dt>Regulatory test</dt><dd>A test the law requires before a product such as a medicine or pesticide can be sold.</dd></div>
+  </dl></div>
+  <div class="fr">
+  <h2>NAMs : tester avec la biologie humaine, sans animaux</h2>
+  <p class="lede">« NAMs » désigne en anglais les « nouvelles méthodologies d'approche » : des méthodes qui utilisent des cellules, des tissus ou des données humaines à la place des animaux.</p>
+  <div class="cards">
+    <div><h3>Organoïdes</h3><p>De petits organes de quelques millimètres, cultivés à partir de cellules humaines. Ils reproduisent une partie du fonctionnement d'un rein, d'un foie ou d'un intestin.</p></div>
+    <div><h3>Organes sur puce</h3><p>Des puces de la taille d'une clé USB, avec des canaux où un liquide circule entre des cellules humaines, comme le sang.</p></div>
+    <div><h3>Modèles informatiques</h3><p>Des simulations et de l'intelligence artificielle qui prédisent comment un médicament circule dans le corps et quels effets toxiques il peut avoir.</p></div>
+    <div><h3>Cultures cellulaires 3D</h3><p>Des cellules humaines qui poussent en trois dimensions, en petites billes (sphéroïdes) ou dans des gels, au lieu d'une couche plate. Elles se comportent davantage comme un vrai tissu.</p></div>
+    <div><h3>Bio-impression 3D</h3><p>Des imprimantes qui déposent couche par couche une « bio-encre » contenant des cellules humaines pour fabriquer des tissus, comme de la peau ou du tissu hépatique, sur lesquels tester des substances.</p></div>
+    <div><h3>Modèles ex vivo</h3><p>Du vrai tissu humain, donné après une opération ou issu d'organes impropres à la greffe, maintenu en vie hors du corps pendant un temps pour étudier ses réactions.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">Exemple concret : depuis 2025, l'agence américaine du médicament (FDA) permet de tester certains médicaments à base d'anticorps principalement avec ces méthodes plutôt que sur des singes.</p>
+  <dl class="gloss">
+    <div><dt>Les 3R</dt><dd>Remplacer, Réduire et Raffiner : le principe européen pour utiliser moins d'animaux et réduire leur souffrance.</dd></div>
+    <div><dt>In vitro / in silico</dt><dd>Au laboratoire avec des cellules (« dans le verre ») / sur ordinateur (« dans le silicium »).</dd></div>
+    <div><dt>Essai clinique</dt><dd>Étude avec des volontaires pour vérifier qu'un traitement est sûr et efficace.</dd></div>
+    <div><dt>Test réglementaire</dt><dd>Test exigé par la loi avant de vendre un produit, comme un médicament ou un pesticide.</dd></div>
+  </dl></div>
+  <div class="pt">
+  <h2>NAMs: testar com biologia humana, sem animais</h2>
+  <p class="lede">"NAMs" é a sigla em inglês para "novas metodologias de abordagem": métodos que usam células, tecidos ou dados humanos em vez de animais.</p>
+  <div class="cards">
+    <div><h3>Organoides</h3><p>Pequenos órgãos de poucos milímetros, cultivados a partir de células humanas. Imitam parte do funcionamento de um rim, um fígado ou um intestino.</p></div>
+    <div><h3>Órgãos em chip</h3><p>Chips do tamanho de um pen drive, com canais por onde circula líquido entre células humanas, como se fosse sangue.</p></div>
+    <div><h3>Modelos computacionais</h3><p>Simulações e inteligência artificial que preveem como um medicamento vai circular pelo corpo e que efeitos tóxicos pode ter.</p></div>
+    <div><h3>Culturas celulares 3D</h3><p>Células humanas que crescem em três dimensões, em pequenas esferas (esferoides) ou dentro de géis, em vez de uma camada plana. Elas se comportam de forma mais parecida com um tecido real.</p></div>
+    <div><h3>Bioimpressão 3D</h3><p>Impressoras que depositam, camada por camada, uma "biotinta" com células humanas para fabricar tecidos, como pele ou tecido de fígado, para testar substâncias.</p></div>
+    <div><h3>Modelos ex vivo</h3><p>Tecido humano real, doado após uma cirurgia ou de órgãos que não servem para transplante, mantido vivo fora do corpo por um tempo para estudar como ele reage.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">Exemplo real: desde 2025, a agência de medicamentos dos EUA (FDA) permite que alguns medicamentos de anticorpos sejam testados principalmente com esses métodos em vez de macacos.</p>
+  <dl class="gloss">
+    <div><dt>Os 3Rs</dt><dd>Substituir, Reduzir e Refinar (Replace, Reduce, Refine): o princípio europeu para usar menos animais e diminuir seu sofrimento.</dd></div>
+    <div><dt>In vitro / in silico</dt><dd>No laboratório com células ("no vidro") / no computador ("no silício").</dd></div>
+    <div><dt>Ensaio clínico</dt><dd>Estudo com voluntários para verificar se um tratamento é seguro e funciona.</dd></div>
+    <div><dt>Teste regulatório</dt><dd>Teste exigido por lei antes de vender um produto, como um medicamento ou um agrotóxico.</dd></div>
+  </dl></div>
+</div></section>
+
+<style>
+#cambios{background:var(--tint)}
+.tl{list-style:none;margin:28px 0 0;padding:0;border-left:3px solid var(--blue)}
+.tl li{position:relative;padding:0 0 26px 26px}.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.tl li.hot::before{border-color:var(--red);background:var(--red)}
+.tl time{display:block;font-weight:700;color:var(--blue)}.tl li.hot time{color:var(--red)}.tl p{margin:2px 0 0;max-width:70ch}
+</style>
+<section id="cambios"><div class="wrap">
+  <div class="es">
+  <h2>Las autoridades ya se están moviendo</h2>
+  <p class="lede">En pocos años se ha pasado de exigir animales por defecto a pedir que se justifique por qué se usan.</p>
+  <ol class="tl">
+    <li><time>2010</time><p>Una directiva europea fija como objetivo dejar de usar animales en investigación y en pruebas obligatorias en cuanto la ciencia lo permita.</p></li>
+    <li><time>Diciembre 2022</time><p>EE. UU. aprueba una ley que elimina la obligación de probar los nuevos fármacos en animales antes de probarlos en personas.</p></li>
+    <li><time>Abril 2025</time><p>La FDA publica su plan para reducir las pruebas con animales, empezando por los fármacos de anticuerpos.</p></li>
+    <li><time>Diciembre 2025</time><p>Las instituciones europeas pactan una nueva ley de medicamentos que incluye medidas para sustituir las pruebas con animales.</p></li>
+    <li><time>Abril 2026</time><p>La FDA hace balance del primer año, incluido el abandono de estudios de seis meses en monos para los fármacos de anticuerpos.</p></li>
+    <li class="hot"><time>Junio 2026</time><p>La Comisión Europea aprueba su plan para dejar de usar animales en las pruebas de seguridad de sustancias químicas: 22 acciones en 15 ámbitos, entre ellos pesticidas, aditivos y medicamentos.</p></li>
+  </ol></div>
+  <div class="en">
+  <h2>The authorities are already moving</h2>
+  <p class="lede">In a few years, the default has shifted from requiring animals to asking for a reason to use them.</p>
+  <ol class="tl">
+    <li><time>2010</time><p>An EU directive sets the goal of ending animal use in research and mandatory testing as soon as science allows.</p></li>
+    <li><time>December 2022</time><p>The US passes a law removing the requirement to test new drugs on animals before testing them in people.</p></li>
+    <li><time>April 2025</time><p>The FDA publishes its plan to reduce animal testing, starting with antibody drugs.</p></li>
+    <li><time>December 2025</time><p>EU institutions agree a new medicines law that includes measures to replace animal tests.</p></li>
+    <li><time>April 2026</time><p>The FDA reviews its first year, including dropping six-month monkey studies for antibody drugs.</p></li>
+    <li class="hot"><time>June 2026</time><p>The European Commission adopts its plan to phase out animals in chemical safety testing: 22 actions across 15 areas, including pesticides, additives and medicines.</p></li>
+  </ol></div>
+  <div class="fr">
+  <h2>Les autorités ont déjà commencé à bouger</h2>
+  <p class="lede">En quelques années, on est passé d'une exigence d'animaux par défaut à l'obligation de justifier leur utilisation.</p>
+  <ol class="tl">
+    <li><time>2010</time><p>Une directive européenne fixe l'objectif de remplacer les animaux dans la recherche et les tests obligatoires dès que la science le permettra.</p></li>
+    <li><time>Décembre 2022</time><p>Les États-Unis adoptent une loi qui supprime l'obligation de tester les nouveaux médicaments sur des animaux avant les essais chez l'humain.</p></li>
+    <li><time>Avril 2025</time><p>La FDA publie son plan pour réduire les tests sur animaux, en commençant par les médicaments à base d'anticorps.</p></li>
+    <li><time>Décembre 2025</time><p>Les institutions européennes concluent un accord sur une nouvelle loi sur les médicaments, avec des mesures pour remplacer les tests sur animaux.</p></li>
+    <li><time>Avril 2026</time><p>La FDA dresse le bilan de la première année, dont l'abandon des études de six mois sur des singes pour les anticorps.</p></li>
+    <li class="hot"><time>Juin 2026</time><p>La Commission européenne adopte son plan pour abandonner les animaux dans l'évaluation de la sécurité chimique : 22 actions dans 15 domaines, dont les pesticides, les additifs et les médicaments.</p></li>
+  </ol></div>
+  <div class="pt">
+  <h2>As autoridades já estão se mexendo</h2>
+  <p class="lede">Em poucos anos, passou-se de exigir animais por padrão a pedir justificativa para usá-los.</p>
+  <ol class="tl">
+    <li><time>2010</time><p>Uma diretiva europeia define a meta de substituir animais na pesquisa e nos testes obrigatórios assim que a ciência permitir.</p></li>
+    <li><time>Dezembro 2022</time><p>Os EUA aprovam uma lei que acaba com a obrigação de testar novos medicamentos em animais antes dos testes em pessoas.</p></li>
+    <li><time>Abril 2025</time><p>A FDA publica seu plano para reduzir os testes em animais, começando pelos medicamentos de anticorpos.</p></li>
+    <li><time>Dezembro 2025</time><p>As instituições europeias fecham acordo sobre uma nova lei de medicamentos com medidas para substituir os testes em animais.</p></li>
+    <li><time>Abril 2026</time><p>A FDA faz o balanço do primeiro ano, incluindo o fim dos estudos de seis meses em macacos para anticorpos.</p></li>
+    <li class="hot"><time>Junho 2026</time><p>A Comissão Europeia aprova seu plano para abandonar os animais nos testes de segurança química: 22 ações em 15 áreas, entre elas agrotóxicos, aditivos e medicamentos.</p></li>
+  </ol></div>
+</div></section>
+
+<style>
+#europa{background:var(--band);color:#fff}#europa .lede,#europa .note{color:#d7e3f1}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:28px}
+.reasons h3{color:#fff}.reasons p{margin:0;font-size:16px;color:#e6edf6}
+@media(max-width:820px){.reasons{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="europa"><div class="wrap">
+  <div class="es">
+  <h2>¿Por qué se siguen exigiendo animales para aprobar medicamentos?</h2>
+  <p class="lede">No es que las autoridades ignoren los datos. Es un sistema construido durante décadas alrededor de las pruebas con animales, y cambia más despacio que la ciencia.</p>
+  <div class="reasons">
+    <div><h3>Está escrito en la ley</h3><p>Las normas para aprobar medicamentos piden una serie de pruebas previas que, en la práctica, incluyen animales.</p></div>
+    <div><h3>Un círculo vicioso</h3><p>Un método nuevo no se acepta hasta que está validado, y no se valida hasta que se usa lo suficiente. Romperlo exige inversión pública.</p></div>
+    <div><h3>Miedo al riesgo</h3><p>Ante la duda, la autoridad prefiere el método conocido, aunque prediga mal: aprobar un fármaco peligroso se percibe como peor error.</p></div>
+    <div><h3>Cada país, sus normas</h3><p>Un fármaco se vende en todo el mundo. Si EE. UU., Europa y Japón no aceptan los mismos métodos, las empresas hacen las pruebas que pida el país más exigente.</p></div>
+  </div>
+  <p class="note" style="margin-top:28px">Lo que cambia: la nueva ley europea de medicamentos prohíbe hacer pruebas con animales cuando ya exista un método sin animales que sea científicamente válido, y las agencias del medicamento de todo el mundo se han propuesto sustituirlas a largo plazo.</p></div>
+  <div class="en">
+  <h2>Why are animals still required to approve medicines?</h2>
+  <p class="lede">It's not that regulators ignore the data. It's a system built over decades around animal testing, and it changes more slowly than science.</p>
+  <div class="reasons">
+    <div><h3>It's written into law</h3><p>Rules for approving medicines require a set of prior tests that, in practice, include animals.</p></div>
+    <div><h3>A vicious circle</h3><p>A new method isn't accepted until it's validated, and it isn't validated until it's widely used. Breaking the cycle takes public investment.</p></div>
+    <div><h3>Fear of risk</h3><p>When in doubt, regulators stick with the familiar method, even if it predicts poorly: approving a dangerous drug feels like the worse mistake.</p></div>
+    <div><h3>Every country, its own rules</h3><p>Drugs are sold worldwide. If the US, Europe and Japan don't accept the same methods, companies run whatever tests the strictest market demands.</p></div>
+  </div>
+  <p class="note" style="margin-top:28px">What's changing: the new EU medicines law bans animal tests where a scientifically valid non-animal method already exists, and medicines agencies worldwide have set the long-term goal of replacing them.</p></div>
+  <div class="fr">
+  <h2>Pourquoi exige-t-on encore des animaux pour autoriser les médicaments ?</h2>
+  <p class="lede">Ce n'est pas que les autorités ignorent les données. C'est un système construit pendant des décennies autour des tests sur animaux, qui évolue plus lentement que la science.</p>
+  <div class="reasons">
+    <div><h3>C'est inscrit dans la loi</h3><p>Les règles d'autorisation des médicaments imposent une série de tests préalables qui, en pratique, incluent des animaux.</p></div>
+    <div><h3>Un cercle vicieux</h3><p>Une nouvelle méthode n'est acceptée qu'une fois validée, et elle n'est validée que si elle est assez utilisée. Briser ce cercle demande de l'investissement public.</p></div>
+    <div><h3>La peur du risque</h3><p>Dans le doute, l'autorité préfère la méthode connue, même si elle prédit mal : autoriser un médicament dangereux est perçu comme la pire erreur.</p></div>
+    <div><h3>À chaque pays ses règles</h3><p>Un médicament se vend dans le monde entier. Si les États-Unis, l'Europe et le Japon n'acceptent pas les mêmes méthodes, les entreprises font les tests exigés par le marché le plus strict.</p></div>
+  </div>
+  <p class="note" style="margin-top:28px">Ce qui change : la nouvelle loi européenne sur les médicaments interdit les tests sur animaux lorsqu'une méthode sans animaux scientifiquement valable existe déjà, et les agences du médicament du monde entier se sont fixé l'objectif à long terme de les remplacer.</p></div>
+  <div class="pt">
+  <h2>Por que ainda se exigem animais para aprovar medicamentos?</h2>
+  <p class="lede">Não é que as autoridades ignorem os dados. É um sistema construído durante décadas em torno dos testes em animais, e ele muda mais devagar que a ciência.</p>
+  <div class="reasons">
+    <div><h3>Está escrito na lei</h3><p>As regras para aprovar medicamentos exigem uma série de testes prévios que, na prática, incluem animais.</p></div>
+    <div><h3>Um círculo vicioso</h3><p>Um método novo só é aceito depois de validado, e só é validado depois de ser usado o bastante. Quebrar esse ciclo exige investimento público.</p></div>
+    <div><h3>Medo do risco</h3><p>Na dúvida, a autoridade prefere o método conhecido, mesmo que preveja mal: aprovar um medicamento perigoso parece o erro pior.</p></div>
+    <div><h3>Cada país, suas regras</h3><p>Um medicamento é vendido no mundo todo. Se EUA, Europa e Japão não aceitam os mesmos métodos, as empresas fazem os testes que o mercado mais exigente pedir.</p></div>
+  </div>
+  <p class="note" style="margin-top:28px">O que está mudando: a nova lei europeia de medicamentos proíbe testes em animais quando já existe um método sem animais cientificamente válido, e as agências de medicamentos do mundo todo definiram a meta de longo prazo de substituí-los.</p></div>
+</div></section>
+
+<style>
+.plat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.plat a{display:block;border:1px solid var(--line);padding:20px;text-decoration:none;color:var(--ink)}.plat a:hover{border-color:var(--blue)}
+.plat b{display:block;font-size:19px;color:var(--blue)}.plat span{font-size:15px;color:var(--soft)}.plat strong{display:block;font-size:26px;margin:8px 0 4px;color:var(--ink)}
+@media(max-width:820px){.plat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="datos"><div class="wrap">
+  <div class="es"><h2>Datos oficiales: dónde mirarlos tú</h2>
+  <p class="lede">Las cifras de animales usados no las inventan las ONG: los gobiernos están obligados a publicarlas cada año. Estas son las fuentes primarias.</p></div>
+  <div class="en"><h2>Official data: where to check it yourself</h2>
+  <p class="lede">Animal use figures aren't made up by NGOs: governments are required to publish them every year. These are the primary sources.</p></div>
+  <div class="fr"><h2>Données officielles : où les consulter vous-même</h2>
+  <p class="lede">Les chiffres sur les animaux utilisés ne sont pas inventés par des ONG : les gouvernements sont tenus de les publier chaque année. Voici les sources primaires.</p></div>
+  <div class="pt"><h2>Dados oficiais: onde conferir você mesmo</h2>
+  <p class="lede">Os números de animais usados não são inventados por ONGs: os governos são obrigados a publicá-los todo ano. Estas são as fontes primárias.</p></div>
+  <div class="plat">
+    <a href="https://environment.ec.europa.eu/topics/chemicals/animals-science/statistics-and-non-technical-project-summaries_en"><b>ALURES · <span class="es">Unión Europea</span><span class="en">European Union</span><span class="fr">Union européenne</span><span class="pt">União Europeia</span></b><strong><span class="es">7,97 M</span><span class="en">7.97 M</span><span class="fr">7,97 M</span><span class="pt">7,97 mi</span></strong><span class="es">Base de datos de la Comisión con todos los países de la UE desde 2015. Último dato: 2023, primer uso.</span><span class="en">Commission database covering all EU countries since 2015. Latest: 2023, first use.</span><span class="fr">Base de données de la Commission couvrant tous les pays de l'UE depuis 2015. Dernier chiffre : 2023, première utilisation.</span><span class="pt">Base de dados da Comissão com todos os países da UE desde 2015. Último dado: 2023, primeiro uso.</span></a>
+    <a href="https://www.mapa.gob.es/es/ganaderia/temas/bienestar-animal/en-la-investigacion/informes_y_publicaciones"><b>MAPA · <span class="es">España</span><span class="en">Spain</span><span class="fr">Espagne</span><span class="pt">Espanha</span></b><strong><span class="es">706.625</span><span class="en">706,625</span><span class="fr">706 625</span><span class="pt">706.625</span></strong><span class="es">Usos de animales (sin contar peces) en 2024. El 76 % fue para investigación y el 22 % para pruebas obligatorias.</span><span class="en">Animal uses (excluding fish) in 2024. 76% for research and 22% for mandatory testing.</span><span class="fr">Utilisations d'animaux (hors poissons) en 2024. 76 % pour la recherche et 22 % pour les tests obligatoires.</span><span class="pt">Usos de animais (sem contar peixes) em 2024. 76 % para pesquisa e 22 % para testes obrigatórios.</span></a>
+    <a href="https://www.gov.uk/government/collections/statistics-of-scientific-procedures-on-living-animals"><b>Home Office · <span class="es">Reino Unido</span><span class="en">United Kingdom</span><span class="fr">Royaume-Uni</span><span class="pt">Reino Unido</span></b><strong><span class="es">2,54 M</span><span class="en">2.54 M</span><span class="fr">2,54 M</span><span class="pt">2,54 mi</span></strong><span class="es">Procedimientos en Gran Bretaña en 2025, la cifra más baja desde que existe la ley de 1986.</span><span class="en">Procedures in Great Britain in 2025, the lowest since the 1986 Act.</span><span class="fr">Procédures en Grande-Bretagne en 2025, le chiffre le plus bas depuis la loi de 1986.</span><span class="pt">Procedimentos na Grã-Bretanha em 2025, o menor número desde a lei de 1986.</span></a>
+    <a href="https://www.aphis.usda.gov/awa/research-facility-report/annual-summary"><b>USDA APHIS · <span class="es">Estados Unidos</span><span class="en">United States</span><span class="fr">États-Unis</span><span class="pt">Estados Unidos</span></b><strong><span class="es">775.297</span><span class="en">775,297</span><span class="fr">775 297</span><span class="pt">775.297</span></strong><span class="es">Animales en 2024 según la ley de bienestar animal, que no cuenta ratones, ratas ni aves (la gran mayoría).</span><span class="en">Animals in 2024 under the Animal Welfare Act, which excludes mice, rats and birds (the vast majority).</span><span class="fr">Animaux en 2024 selon la loi sur le bien-être animal, qui exclut souris, rats et oiseaux (la grande majorité).</span><span class="pt">Animais em 2024 segundo a lei de bem-estar animal, que não conta camundongos, ratos nem aves (a grande maioria).</span></a>
+    <a href="https://tsar.jrc.ec.europa.eu/"><b>TSAR · <span class="es">Métodos sin animales</span><span class="en">Non-animal methods</span><span class="fr">Méthodes sans animaux</span><span class="pt">Métodos sem animais</span></b><span class="es">Registro de la Comisión Europea que sigue en qué punto de validación y aceptación está cada método alternativo.</span><span class="en">European Commission registry tracking each alternative method's stage of validation and acceptance.</span><span class="fr">Registre de la Commission européenne qui suit l'étape de validation et d'acceptation de chaque méthode alternative.</span><span class="pt">Registro da Comissão Europeia que acompanha em que etapa de validação e aceitação está cada método alternativo.</span></a>
+    <a href="https://www.fda.gov/media/191986/download"><b>FDA · <span class="es">Plan de EE. UU.</span><span class="en">US roadmap</span><span class="fr">Plan américain</span><span class="pt">Plano dos EUA</span></b><span class="es">Informes de progreso de la agencia del medicamento estadounidense sobre la reducción de pruebas con animales.</span><span class="en">US drug agency progress reports on reducing animal testing.</span><span class="fr">Rapports d'avancement de l'agence américaine du médicament sur la réduction des tests sur animaux.</span><span class="pt">Relatórios de progresso da agência de medicamentos dos EUA sobre a redução de testes em animais.</span></a>
+  </div>
+  <p class="note es" style="margin-top:20px">Ojo al comparar: cada país cuenta distinto (animales o usos, con o sin peces, con o sin ratones), así que las cifras no se pueden sumar ni comparar directamente.</p>
+  <p class="note en" style="margin-top:20px">Careful when comparing: each country counts differently (animals or uses, with or without fish or mice), so figures can't be added up or compared directly.</p>
+  <p class="note fr" style="margin-top:20px">Attention aux comparaisons : chaque pays compte différemment (animaux ou utilisations, avec ou sans poissons ni souris), donc les chiffres ne s'additionnent pas et ne se comparent pas directement.</p>
+  <p class="note pt" style="margin-top:20px">Cuidado ao comparar: cada país conta de um jeito (animais ou usos, com ou sem peixes ou camundongos), então os números não podem ser somados nem comparados diretamente.</p>
+</div></section>
+
+<style>
+#objeciones{background:var(--tint)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{cursor:pointer;font-size:19px;font-weight:600;min-height:44px;display:flex;align-items:center}
+.faq summary:focus-visible{outline:3px solid var(--red);outline-offset:4px}.faq p{margin:10px 0 0;max-width:72ch}
+</style>
+<section id="objeciones" class="faq"><div class="wrap">
+  <div class="es">
+  <h2>Preguntas y objeciones frecuentes</h2>
+  <p class="lede">Una web de evidencia es más creíble cuando responde también a los mejores argumentos en contra.</p>
+  <details><summary>«Casi todos los medicamentos actuales se probaron en animales»</summary><p>Es cierto, porque la ley lo exigía. Que algo fuera obligatorio no demuestra que fuera la mejor forma de hacerlo. La pregunta es si hoy hay alternativas igual de buenas o mejores para cada caso.</p></details>
+  <details><summary>«El 90 % de fracasos no es culpa de los animales»</summary><p>En parte es así: también influyen otras decisiones. Pero la Comisión Europea señala que la mayoría de fracasos se deben a toxicidad o ineficacia que las pruebas en animales no anticiparon, justo lo que deberían detectar.</p></details>
+  <details><summary>«El estudio de 2024 encontró un 86 % de coincidencia»</summary><p>Sí, en los tratamientos que llegaron a compararse. Aun así, solo el 5 % se aprobó. Los propios autores piden mejorar tanto los estudios con animales como los ensayos con personas.</p></details>
+  <details><summary>«Los métodos nuevos no reproducen un cuerpo entero»</summary><p>Es su principal límite hoy, sobre todo para efectos a largo plazo o en todo el organismo. Por eso el cambio es gradual y empieza donde ya hay pruebas suficientes.</p></details>
+  <details><summary>«¿Y las pruebas en cosméticos?»</summary><p>En la UE, desde 2013 no se pueden vender cosméticos ni ingredientes probados en animales para ese fin. Aun así, algunos ingredientes pueden acabar probándose en animales bajo las normas de sustancias químicas.</p></details></div>
+  <div class="en">
+  <h2>Frequent questions and objections</h2>
+  <p class="lede">An evidence site is more credible when it also answers the best arguments against it.</p>
+  <details><summary>"Almost every medicine today was tested on animals"</summary><p>True, because the law required it. Something being mandatory doesn't prove it was the best way. The question is whether equally good or better alternatives exist today for each case.</p></details>
+  <details><summary>"The 90% failure rate isn't animals' fault"</summary><p>Partly true: other choices matter too. But the European Commission notes most failures come from toxicity or lack of efficacy that animal tests didn't foresee, which is exactly what they're meant to catch.</p></details>
+  <details><summary>"The 2024 study found 86% agreement"</summary><p>Yes, for treatments that got as far as being compared. Even so, only 5% were approved. The authors themselves call for better animal studies and better human trials.</p></details>
+  <details><summary>"New methods can't reproduce a whole body"</summary><p>That's their main limit today, especially for long-term or whole-body effects. That's why the shift is gradual and starts where the evidence is already strong.</p></details>
+  <details><summary>"What about cosmetics testing?"</summary><p>Since 2013, the EU has banned selling cosmetics or ingredients tested on animals for that purpose. Even so, some ingredients can still end up tested on animals under chemicals rules.</p></details></div>
+  <div class="fr">
+  <h2>Questions et objections fréquentes</h2>
+  <p class="lede">Un site de données est plus crédible quand il répond aussi aux meilleurs arguments contraires.</p>
+  <details><summary>« Presque tous les médicaments actuels ont été testés sur des animaux »</summary><p>C'est vrai, parce que la loi l'exigeait. Qu'une chose soit obligatoire ne prouve pas que ce soit la meilleure méthode. La question est de savoir s'il existe aujourd'hui des alternatives aussi bonnes ou meilleures, cas par cas.</p></details>
+  <details><summary>« Les 90 % d'échecs ne sont pas la faute des animaux »</summary><p>En partie : d'autres choix comptent aussi. Mais la Commission européenne souligne que la plupart des échecs viennent d'une toxicité ou d'une inefficacité que les tests sur animaux n'avaient pas anticipées, précisément ce qu'ils devraient détecter.</p></details>
+  <details><summary>« L'étude de 2024 a trouvé 86 % de concordance »</summary><p>Oui, pour les traitements qui ont pu être comparés. Malgré cela, seuls 5 % ont été autorisés. Les auteurs eux-mêmes demandent de meilleures études animales et de meilleurs essais cliniques.</p></details>
+  <details><summary>« Les nouvelles méthodes ne reproduisent pas un corps entier »</summary><p>C'est leur principale limite aujourd'hui, surtout pour les effets à long terme ou sur l'organisme entier. C'est pourquoi la transition est progressive et commence là où les preuves sont déjà solides.</p></details>
+  <details><summary>« Et les tests pour les cosmétiques ? »</summary><p>Depuis 2013, l'UE interdit la vente de cosmétiques ou d'ingrédients testés sur des animaux à cette fin. Certains ingrédients peuvent toutefois être testés sur des animaux au titre de la réglementation sur les produits chimiques.</p></details></div>
+  <div class="pt">
+  <h2>Perguntas e objeções frequentes</h2>
+  <p class="lede">Um site de evidências é mais confiável quando também responde aos melhores argumentos contrários.</p>
+  <details><summary>"Quase todos os medicamentos atuais foram testados em animais"</summary><p>É verdade, porque a lei exigia. Algo ser obrigatório não prova que era a melhor forma de fazer. A pergunta é se hoje existem alternativas tão boas ou melhores para cada caso.</p></details>
+  <details><summary>"Os 90 % de fracassos não são culpa dos animais"</summary><p>Em parte: outras escolhas também pesam. Mas a Comissão Europeia aponta que a maioria dos fracassos vem de toxicidade ou ineficácia que os testes em animais não anteciparam, justamente o que deveriam detectar.</p></details>
+  <details><summary>"O estudo de 2024 encontrou 86 % de concordância"</summary><p>Sim, nos tratamentos que chegaram a ser comparados. Mesmo assim, só 5 % foram aprovados. Os próprios autores pedem estudos com animais e ensaios em humanos mais bem desenhados.</p></details>
+  <details><summary>"Os métodos novos não reproduzem um corpo inteiro"</summary><p>É o principal limite deles hoje, sobretudo para efeitos de longo prazo ou no organismo todo. Por isso a mudança é gradual e começa onde as evidências já são sólidas.</p></details>
+  <details><summary>"E os testes em cosméticos?"</summary><p>Desde 2013, a UE proíbe vender cosméticos ou ingredientes testados em animais para esse fim. Mesmo assim, alguns ingredientes ainda podem ser testados em animais pelas regras de substâncias químicas.</p></details></div>
+</div></section>
+
+<style>
+#fuentes ol{columns:2 340px;column-gap:48px;padding-left:1.2em;font-size:15px}#fuentes li{break-inside:avoid;margin-bottom:10px}
+#fuentes h3{margin-top:36px}.yr{color:var(--soft)}
+footer{padding:28px 0;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+</style>
+<section id="fuentes"><div class="wrap">
+  <h2 class="es">Fuentes</h2><h2 class="en">Sources</h2><h2 class="fr">Sources</h2><h2 class="pt">Fontes</h2>
+  <h3 class="es">Fuentes primarias citadas en esta web</h3><h3 class="en">Primary sources cited on this site</h3><h3 class="fr">Sources primaires citées sur ce site</h3><h3 class="pt">Fontes primárias citadas neste site</h3>
+  <ol>
+    <li><a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002667">Ineichen et al. (2024). Analysis of animal-to-human translation…, PLOS Biology</a></li>
+    <li><a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC130396">Joint Research Centre (JRC), European Commission</a></li>
+    <li><a href="https://eur-lex.europa.eu/eli/C/2026/3087/oj">European Commission (2026). Roadmap towards phasing out animal testing for chemical safety assessments</a></li>
+    <li><a href="https://www.eara.eu/press-releases/the-2023-eu-figures-on-the-number-of-animals-used-in-research-were-released">EARA: 2023 EU figures</a></li>
+    <li><a href="https://cea.unizar.es/sites/cea/files/2025-11/mapa_graficas_usos_animales_2024_0.pdf">MAPA (2024), gráficos de Lluís Montoliu (CSIC)</a></li>
+    <li><a href="https://www.gov.uk/government/statistics/scientific-procedures-on-living-animals-great-britain-2025">Home Office (2026). Scientific procedures on living animals, Great Britain 2025</a></li>
+    <li><a href="https://www.aphis.usda.gov/sites/default/files/fy2024-research-animal-use-summary.pdf">USDA APHIS. FY2024 Research Facility Annual Report Summary</a></li>
+    <li><a href="https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs">FDA (2025). Plan to phase out animal testing for monoclonal antibodies</a></li>
+    <li><a href="https://www.fda.gov/media/191986/download">FDA (2026). Year One Progress and the Path Forward</a></li>
+    <li><a href="https://www.ema.europa.eu/en/human-regulatory-overview/research-development/ethical-use-animals-medicine-testing">EMA: Ethical use of animals in medicine testing</a></li>
+    <li><a href="https://ema.europa.eu/en/news/global-regulators-call-advancing-alternatives-animal-testing-across-medicine-lifecycle">EMA / ICMRA: Global regulators call for alternatives</a></li>
+    <li><a href="https://www.peta.de/wp-content/uploads/2026/07/2026-03-10-Policy-Brief_EU-Pharma-Directive-Annex-Update_PETA_final.pdf">PETA (2026). Briefing on the new EU medicines directive</a></li>
+    <li><a href="https://www.understandinganimalresearch.org.uk/news/the-90-myth">Understanding Animal Research: "The 90% myth" <span class="es">(organización favorable a la investigación con animales)</span><span class="en">(organisation supporting animal research)</span><span class="fr">(organisation favorable à la recherche animale)</span><span class="pt">(organização favorável à pesquisa com animais)</span></a></li>
+  </ol>
+  <h3 class="es">Lecturas recomendadas: resúmenes de Faunalytics</h3><h3 class="en">Further reading: Faunalytics summaries</h3><h3 class="fr">Pour aller plus loin : résumés de Faunalytics</h3><h3 class="pt">Leituras recomendadas: resumos da Faunalytics</h3>
+  <p class="note es">Faunalytics resume estudios científicos en lenguaje sencillo (en inglés). Los más antiguos sirven de contexto histórico, pero sus cifras pueden estar desactualizadas.</p>
+  <p class="note en">Faunalytics summarises scientific studies in plain language. Older entries are useful as historical context, but their figures may be out of date.</p>
+  <p class="note fr">Faunalytics résume des études scientifiques en langage simple (en anglais). Les plus anciennes donnent un contexte historique, mais leurs chiffres peuvent être dépassés.</p>
+  <p class="note pt">A Faunalytics resume estudos científicos em linguagem simples (em inglês). Os mais antigos servem de contexto histórico, mas seus números podem estar desatualizados.</p>
+  <ol id="fauna"></ol>
+</div></section>
+<footer><div class="wrap"><span class="es">Última revisión de datos: diciembre de 2026. ¿Has visto un error? Todas las fuentes están enlazadas para comprobarlo.</span><span class="en">Data last reviewed: December 2026. Spotted an error? Every source is linked so you can check.</span><span class="fr">Dernière vérification des données : décembre 2026. Vous avez repéré une erreur ? Toutes les sources sont en lien pour vérifier.</span><span class="pt">Última revisão dos dados: dezembro de 2026. Viu algum erro? Todas as fontes têm link para você conferir.</span></div></footer>
+
+<script>
+{
+const F=[["why-the-forced-swim-test-is-losing-ground","Why The Forced Swim Test Is Losing Ground",2026],["fishes-are-the-european-unions-overlooked-chemical-testing-casualties","Fishes Are The European Union's Overlooked Chemical Testing Casualties",2026],["breaking-down-the-barriers-to-animal-free-research","Breaking Down The Barriers To Animal-Free Research",2026],["the-cost-of-curiosity","The Cost Of Curiosity: The Research Behind Animal Research Reveals Unnecessary Harm",2026],["mini-organs-big-questions-how-media-frames-ethical-science","Mini-Organs, Big Questions: How Media Frames Ethical Science",2026],["cruelty-free-as-an-on-ramp-into-the-animal-movement","Cruelty-Free As An On-Ramp Into The Animal Movement",2026],["animal-experiments-do-they-translate-to-humans","Animal Experiments: Do They Translate To Humans?",2024],["moving-away-from-animal-experiments-the-student-perspective","Moving Away From Animal Experiments: The Student Perspective",2023],["phasing-out-animal-research-in-the-european-union","Phasing Out Animal Research In The European Union",2022],["research-rodents-demand-better-housing","Research Rodents Demand Better Housing",2022],["innovating-ways-to-save-animals","Innovating Ways To Save Animals",2020],["faunalytics-slack-chat-animal-research-government-waste","Faunalytics Slack Chat: Animal Research And Government Waste",2018],["opportunities-for-research-animal-advocacy","Opportunities For Research Animal Advocacy",2017],["social-science-and-the-future-of-food","Social Science And The Future Of Food",2017],["animal-advocacy-by-numbers","Animal Advocacy By Numbers",2016],["health-care-workers-animal-research-and-effectiveness","Health Care Workers, Animal Research, and Effectiveness",2015],["animals-used-in-research-2014-usda-report","Animals Used in Research – 2014 USDA Report",2015],["lost-in-translation","Lost In Translation",2014],["a-survey-of-the-factors-influencing-the-use-of-animal-testing-to-meet-regulatory-requirements","Regulatory Animal Testing: Factors Influencing the Use of Animal Testing to Meet Regulatory Requirements",2014],["regulatory-acceptance-and-use-of-3r-models-for-pharmaceuticals-and-chemicals-expert-opinions-on-the-state-of-affairs","Regulatory Acceptance Of 3R Models For Pharmaceuticals",2014],["how-to-break-a-stalemate-on-animal-issues","How To Break A Stalemate On Animal Issues",2013],["views-on-animal-experimentation-2","Views On Animal Experimentation",2012],["mounting-opposition-to-vivisection","Mounting Opposition To Vivisection",2012],["few-rules-and-fewer-protesters-draw-animal-testing-to-china","Few Rules And Fewer Protesters Draw Animal Testing To China",2012],["views-on-animal-experimentation-alternatives-to-animal-experimentation","Views On Animal Experimentation / Alternatives To Animal Experimentation",2011],["because-there-are-better-things-to-waste-your-money-on","Because There Are Better Things To Waste Your Money On",2011],["sixth-report-on-the-number-of-animals-used-for-experimental-and-other-scientific-purposes-eu","Sixth Report On The Number Of Animals Used For Experimental And Other Scientific Purposes [EU]",2010],["can-animal-models-of-disease-reliably-inform-human-studies","Can Animal Models Of Disease Reliably Inform Human Studies?",2010],["statistics-of-scientific-procedures-on-living-animals-great-britain-2008","Statistics Of Scientific Procedures On Living Animals, Great Britain 2008",2009],["public-attitudes-toward-animal-research-some-international-comparisons","Public Attitudes Toward Animal Research: Some International Comparisons",2007],["state-of-the-animals-2001-chapter-3-social-attitudes-and-animals","State of the Animals 2001 – Chapter 3: Social Attitudes and Animals",2001]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('fauna').innerHTML=F.map(([s,t,y])=>`<li><a href="https://faunalytics.org/${esc(s)}/">${esc(t)}</a> <span class="yr">(${y})</span></li>`).join('');
+const T={es:'Más allá del modelo animal',en:'Beyond the animal model',fr:'Au-delà du modèle animal',pt:'Além do modelo animal'};
+const h=document.documentElement,btns=document.querySelectorAll('.lang button');
+const set=l=>{if(!T[l])l='es';h.dataset.lang=l;h.lang=l==='pt'?'pt-BR':l;document.title=T[l];btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===l)));try{localStorage.setItem('lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+const nav=(navigator.language||'es').slice(0,2).toLowerCase();
+set(saved||(T[nav]?nav:'en'));
+btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.v)));
+}
+</script>
+</body>
+</html>
